@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>POAmath | Learn Functions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav><div class="brand">POA<span>math</span> ✦</div><div class="navlinks"><button onclick="showHome()">Home</button><button onclick="openExam()">Take Exam</button><button onclick="showScores()">My Scores</button></div></nav>
+<div class="hero"><div class="eyebrow">YOUR FRIENDLY FUNCTION STUDY HUB</div><h1>Make functions<br>make sense.</h1><p>Learn at your own pace with simple lessons, guided examples, practice questions, and a 35-item multiple-choice exam.</p><div class="hero-actions"><button class="btn light" onclick="openLesson('table')">Start learning →</button><button class="btn" onclick="openExam()">Take the 35-item exam</button></div></div>
+</header>
+<main>
+<div id="home">
+<div class="stats"><div class="stat"><strong>03</strong><small>Learning topics</small></div><div class="stat"><strong>35</strong><small>Exam questions</small></div><div class="stat"><strong>∞</strong><small>Practice at your pace</small></div></div>
+<div class="section-head"><div><h2>Choose a lesson</h2><p>Build your understanding one step at a time.</p></div></div>
+<div class="topics">
+<div class="topic-card" onclick="openLesson('table')"><div class="topic-icon">📊</div><h3>Table of Functions</h3><p>Identify inputs, outputs, ordered pairs, and function rules using tables.</p><span class="tag">NAMING FUNCTIONS</span></div>
+<div class="topic-card" onclick="openLesson('evaluate')"><div class="topic-icon">🧮</div><h3>Evaluating Functions</h3><p>Substitute a given value into a function and simplify correctly.</p><span class="tag">STEP-BY-STEP</span></div>
+<div class="topic-card" onclick="openLesson('piecewise')"><div class="topic-icon">🧩</div><h3>Piecewise Functions</h3><p>Choose the correct rule based on a condition and solve word problems.</p><span class="tag">PROBLEM SOLVING</span></div>
+</div>
+<div class="section-head"><div><h2>Ready to test yourself?</h2><p>Answer 35 multiple-choice questions and get your score instantly.</p></div><button class="btn" onclick="openExam()">Start exam →</button></div>
+</div>
+
+<div id="lesson" class="content"><button class="back" onclick="showHome()">← Back to lessons</button><div class="panel" id="lessonBody"></div></div>
+<div id="exam" class="content"><button class="back" onclick="showHome()">← Back to home</button><div class="panel"><div class="eyebrow" style="color:var(--purple)">POAMATH • KNOWLEDGE CHECK</div><h2 class="lesson-title">35-Item Multiple Choice Exam</h2><p class="lead">Choose the best answer for each question. Your score will appear after you submit. You can review the correct answers afterward.</p><div class="progress"><span id="examProgress"></span></div><div id="questions"></div><button class="btn" onclick="submitExam()">Submit exam</button><div class="result" id="examResult"></div></div></div>
+<div id="scores" class="content"><button class="back" onclick="showHome()">← Back to home</button><div class="panel"><h2 class="lesson-title">My Scores 🏆</h2><p class="lead">Your latest exam result is saved on this page while this browser keeps its local data.</p><div id="scoreHistory"><p class="muted">No exam scores yet. Take the 35-item exam to get started!</p></div><button class="btn outline" onclick="openExam()">Retake exam</button></div></div>
+</main>
+<footer>POAmath ✦ Learn • Practice • Improve<br>Made for learners. Take your time and enjoy the process!</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
